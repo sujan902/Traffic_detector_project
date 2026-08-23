@@ -1,0 +1,28 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+venv
+__pycache__
+*.pyc
+
+# Builds
+.next/
+out/
+build/
+dist/
+
+# Environment & Local DB
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.db
+*.sqlite3
+
+# System & IDE
+.DS_Store
+.vscode
+.idea
+*.log
